@@ -1,0 +1,8 @@
+{
+  "allow_ips": [],
+  "block_ips": [],
+  "allow_ports": [22, 53, 80, 443],
+  "block_ports": [],
+  "allow_processes": [],
+  "block_processes": []
+}
